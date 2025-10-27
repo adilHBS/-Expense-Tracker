@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Expense Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <main>
+    <h1>Daily Expense Tracker</h1>
+    <h2 id="budget-amount"></h2>
+
+    <input type="number" id="budget" placeholder="Enter your budget">
+    <button onClick="setBudget()">Add Budget</button>
+
+    <hr>
+
+    <input type="text" id="expense-name" placeholder="Expense name">
+    <input type="number" id="expense-amount" placeholder="Expense amount">
+    <button onClick="setExpense()">Add Expense</button>
+
+    <ul id="expense-list"></ul>
+
+    <p id="summary"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+
+
+
+<!-- <body>
+    <h1>Daily Expense Tracker</h1>
+    <h2 id="budget-amount"></h2>
+    <input type="number" name="budget" id="budget">
+    <button onClick="setBudget()">Add Budget</button>
+
+    <hr>
+
+    Expense Name:
+    <input type="text" name="expense-name" id="expense-name">
+    Expense Amount:
+    <input type="number" name="expense" id="expense-amount">
+    <button onClick="setExpense()">Add Expense</button>
+
+    <ul id="expense-list">
+
+    </ul>
+
+    <p id="summary"></p>
+
+
+    <script src="app.js"></script>
+</body> -->
+
+</html>

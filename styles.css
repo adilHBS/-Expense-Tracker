@@ -1,0 +1,147 @@
+/* === Reset & Font === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* === Body Styling === */
+body {
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* === App Container === */
+body > div,
+body {
+    width: 100%;
+}
+
+main {
+    background: #ffffff;
+    width: 100%;
+    max-width: 480px;
+    padding: 30px 25px 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    animation: fadeIn 0.7s ease;
+}
+
+/* === Headings === */
+h1 {
+    color: #1565c0;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #0d47a1;
+    margin-bottom: 25px;
+}
+
+/* === Inputs === */
+input[type="number"],
+input[type="text"] {
+    width: 85%;
+    padding: 12px 14px;
+    border: 2px solid #e3f2fd;
+    border-radius: 10px;
+    margin: 8px 0;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+input:focus {
+    border-color: #2196f3;
+    box-shadow: 0 0 8px rgba(33, 150, 243, 0.3);
+    outline: none;
+}
+
+/* === Buttons === */
+button {
+    background: linear-gradient(135deg, #42a5f5, #1e88e5);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #1e88e5, #1565c0);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+}
+
+/* === Expense List === */
+ul#expense-list {
+    list-style: none;
+    margin-top: 25px;
+    text-align: left;
+}
+
+ul#expense-list li {
+    background: #f5f9ff;
+    border-left: 5px solid #42a5f5;
+    margin-bottom: 12px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* === Summary === */
+#summary {
+    margin-top: 25px;
+    padding: 12px;
+    background: #e3f2fd;
+    border-radius: 12px;
+    font-weight: 600;
+    color: #0d47a1;
+    font-size: 1.1rem;
+}
+
+/* === Divider === */
+hr {
+    margin: 25px 0;
+    border: none;
+    height: 1px;
+    background-color: #bbdefb;
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* === Responsive Design === */
+@media (max-width: 600px) {
+    main {
+        width: 95%;
+        padding: 25px 15px;
+    }
+
+    input[type="number"],
+    input[type="text"] {
+        width: 100%;
+    }
+}
